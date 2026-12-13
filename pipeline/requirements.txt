@@ -1,0 +1,4 @@
+requests>=2.31.0
+mapbox-vector-tile>=2.1.0
+Pillow>=10.0.0
+protobuf>=4.0.0
